@@ -1,0 +1,10 @@
+const int SIZE=1<<14;
+char getc(){
+    static char buf[SIZE],*begin=buf,*end=buf;
+    if(begin==end){
+        begin=buf;
+        end=buf+fread(buf,1,SIZE,stdin);   //精髓读入
+    }
+    return *begin++;   //返回读入 
+}
+#define getchar getc

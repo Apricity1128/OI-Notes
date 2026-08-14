@@ -1,0 +1,13 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "debug",
+            "command":"D:&&cd ${fileDirname}&&g++ ${fileBasename} --std=c++11 -g -o ${fileBasenameNoExtension}.exe&&gdb ${fileBasenameNoExtension}.exe"
+        },
+        {
+            "label": "run",
+            "command":"cd ${fileDirname}&&g++ ${fileBasename} --std=c++11 -g -o ${fileBasenameNoExtension}.exe&&${fileBasenameNoExtension}.exe"
+        }
+    ]
+}

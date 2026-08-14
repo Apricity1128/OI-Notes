@@ -1,0 +1,31 @@
+#include <bits/stdc++.h>
+using namespace std;
+#define ll long long
+const int N=1e2+5,mod=998244353;
+int dp[N][2222],a[N];
+int n;
+int ksm(int a,int b){
+	if(b==0) return 1;
+	int ans=ksm(a,b/2);
+	ans=ans*ans%mod;
+	if(b&1) ans=ans*a%mod;
+	return ans;
+}
+int inv(int n){
+	return ksm(n,mod-2);
+}
+int main(){
+	cin>>n;
+	for(int i=1;i<=n;i++) cin>>a[i];
+	for(int i=1;i<=min(10,a[1]);i++) dp[1][a[i]]=inv(a[1]);
+	for(int i=1;i<=n;i++){
+		for(int j=1;j<=1023;j++){
+			for(int k=1;k<=10;k++){
+				for(int t=1;t<=10;t++){
+					dp[i+1][j]=dp[i][j]+
+				}
+			}
+		}
+	}
+	return 0;
+}

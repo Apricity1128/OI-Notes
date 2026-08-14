@@ -1,0 +1,3 @@
+C.https://vjudge.net/problem/CSG-1266
+D.https://www.luogu.com.cn/problem/P10100
+[ROIR 2023 Day 2] 石头

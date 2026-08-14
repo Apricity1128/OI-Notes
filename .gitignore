@@ -1,0 +1,88 @@
+# ============ OI-Notes 排除规则 ============
+# 原则：只入库代码、题解笔记、模板；其余（课件/测试数据/二进制/破解工具/付费内容）留在本地，不入仓库
+
+# ---- 课件与文档 ----
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+
+# ---- 测试数据 ----
+*.in
+*.out
+*.ans
+*.int
+
+# ---- 比赛包附带的测试库头文件（testlib.h 等，非自写代码）----
+testlib.h
+
+# ---- 课件补充格式 ----
+*.ppsx
+
+# ---- 垃圾图片（模板占位图 / 截图）----
+**/resources/sample.png
+**/2023平邑一中NOIP赛前集训/solution/*.png
+QQ图片*.jpg
+OPDWCXTBM*.jpg
+**/day2_T3/*.png
+**/Day3_下发/*.png
+archive/2024/NOIP2024/csp-/assets/*.png
+archive/2024/Test for QD/*.png
+
+# ---- 二进制 / 编译产物 / 缓存 ----
+*.exe
+*.gch
+*.o
+a.out
+*.zip
+*.rar
+*.7z
+*.mp4
+*.下载
+*.crdownload
+*.lnk
+*.xlsx
+*.log
+*.bat
+*.prob
+*.cdf
+*.sol
+*.jinja
+*.yaml
+*.po
+*.mo
+*.pyinc
+
+# ---- 网页导出（Typora html 副本、NFLSOJ 保存网页）----
+*.html
+*.css
+*_files/
+
+# ---- 系统文件 ----
+desktop.ini
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# ---- 按名排除：备份压缩包（与已解压目录重复）----
+ltr2024.zip
+ltr2024.rar
+二轮省级.rar
+2024烟台青华一轮省集.zip
+NOIP2023.rar
+sdsc.zip
+
+# ---- 按目录排除：破解工具 / 付费课程课件 / 他人目录 / 博客皮肤配置 ----
+方案一-typro序列号生成/
+方案二-Typora历史版(无需破解)/
+方案三-typro-1.6.7-激活补丁（向下兼容）/
+cnblog/
+**/孙允泽/
+**/洛谷省选计划B/*.pdf
+**/洛谷省选计划B/*.zip
+**/洛谷省选计划B/*.pptx
+
+# ---- 整理过程产物 ----
+move.log
+_整理日志/

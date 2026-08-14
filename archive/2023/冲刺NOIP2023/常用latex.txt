@@ -1,0 +1,3 @@
+属于：in
+恒等：equiv
+互素：\not\perp

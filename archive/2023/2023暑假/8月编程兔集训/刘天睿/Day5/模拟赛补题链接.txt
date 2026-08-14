@@ -1,0 +1,5 @@
+day1 www.luogu.com.cn/contest/127051
+day2 www.luogu.com.cn/contest/127261
+day3 www.luogu.com.cn/contest/127425
+day4 www.luogu.com.cn/contest/127679
+day5 www.luogu.com.cn/contest/127839

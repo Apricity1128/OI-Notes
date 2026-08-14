@@ -1,0 +1,4 @@
+A	LibreOJ 4313	P10095 [ROIR 2023 Day 1] 斐波那契乘积
+B	LibreOJ 4195	P10762 [BalticOI 2024] Fire
+C	LibreOJ 4196	P10763 [BalticOI 2024] Tiles
+D	LibreOJ 4197	P10764 [BalticOI 2024] Wall
